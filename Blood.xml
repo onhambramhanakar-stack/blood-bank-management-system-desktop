@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+	<Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+	<PropertyGroup>
+		<Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+		<Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+		<ProjectGuid>{B8D4E5F6-7A8B-9C0D-1E2F-3A4B5C6D7E8F}</ProjectGuid>
+		<OutputType>WinExe</OutputType>
+		<RootNamespace>BloodBankManagementSystem</RootNamespace>
+		<AssemblyName>BloodBankManagementSystem</AssemblyName>
+		<TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+		<FileAlignment>512</FileAlignment>
+		<AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+		<Deterministic>true</Deterministic>
+	</PropertyGroup>
+	<PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+		<PlatformTarget>AnyCPU</PlatformTarget>
+		<DebugSymbols>true</DebugSymbols>
+		<DebugType>full</DebugType>
+		<Optimize>false</Optimize>
+		<OutputPath>bin\Debug\</OutputPath>
+		<DefineConstants>DEBUG;TRACE</DefineConstants>
+		<ErrorReport>prompt</ErrorReport>
+		<WarningLevel>4</WarningLevel>
+	</PropertyGroup>
+	<PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+		<PlatformTarget>AnyCPU</PlatformTarget>
+		<DebugType>pdbonly</DebugType>
+		<Optimize>true</Optimize>
+		<OutputPath>bin\Release\</OutputPath>
+		<DefineConstants>TRACE</DefineConstants>
+		<ErrorReport>prompt</ErrorReport>
+		<WarningLevel>4</WarningLevel>
+	</PropertyGroup>
+	<ItemGroup>
+		<Reference Include="System" />
+		<Reference Include="System.Core" />
+		<Reference Include="System.Data" />
+		<Reference Include="System.Data.SqlClient" />
+		<Reference Include="System.Drawing" />
+		<Reference Include="System.Windows.Forms" />
+		<Reference Include="System.Xml" />
+	</ItemGroup>
+	<ItemGroup>
+		<Compile Include="Program.cs" />
+		<Compile Include="DataAccess\DatabaseHelper.cs" />
+		<Compile Include="Forms\LoginForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Include="Forms\LoginForm.Designer.cs">
+			<DependentUpon>LoginForm.cs</DependentUpon>
+		</Compile>
+		<Compile Include="Forms\DashboardForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Include="Forms\DashboardForm.Designer.cs">
+			<DependentUpon>DashboardForm.cs</DependentUpon>
+		</Compile>
+		<Compile Include="Forms\DonorForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Include="Forms\DonorForm.Designer.cs">
+			<DependentUpon>DonorForm.cs</DependentUpon>
+		</Compile>
+		<Compile Include="Forms\HospitalForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Include="Forms\HospitalForm.Designer.cs">
+			<DependentUpon>HospitalForm.cs</DependentUpon>
+		</Compile>
+		<Compile Include="Forms\PatientRequestForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Include="Forms\PatientRequestForm.Designer.cs">
+			<DependentUpon>PatientRequestForm.cs</DependentUpon>
+		</Compile>
+		<Compile Include="Forms\BloodIssueForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Include="Forms\BloodIssueForm.Designer.cs">
+			<DependentUpon>BloodIssueForm.cs</DependentUpon>
+		</Compile>
+		<Compile Include="Forms\ReportsForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Include="Forms\ReportsForm.Designer.cs">
+			<DependentUpon>ReportsForm.cs</DependentUpon>
+		</Compile>
+		<Compile Include="Helpers\ValidationHelper.cs" />
+		<Compile Include="Models\Donor.cs" />
+		<Compile Include="Models\BloodStock.cs" />
+		<Compile Include="Models\Hospital.cs" />
+		<Compile Include="Models\PatientRequest.cs" />
+		<Compile Include="Models\BloodIssue.cs" />
+		<Compile Include="Properties\AssemblyInfo.cs" />
+		<Compile Include="Properties\Resources.Designer.cs">
+			<AutoGen>True</AutoGen>
+			<DesignTime>True</DesignTime>
+			<DependentUpon>Resources.resx</DependentUpon>
+		</Compile>
+		<Compile Include="Properties\Settings.Designer.cs">
+			<AutoGen>True</AutoGen>
+			<DependentUpon>Settings.settings</DependentUpon>
+			<DesignTimeSharedInput>True</DesignTimeSharedInput>
+		</Compile>
+	</ItemGroup>
+	<ItemGroup>
+		<EmbeddedResource Include="Forms\LoginForm.resx">
+			<DependentUpon>LoginForm.cs</DependentUpon>
+		</EmbeddedResource>
+		<EmbeddedResource Include="Forms\DashboardForm.resx">
+			<DependentUpon>DashboardForm.cs</DependentUpon>
+		</EmbeddedResource>
+		<EmbeddedResource Include="Forms\DonorForm.resx">
+			<DependentUpon>DonorForm.cs</DependentUpon>
+		</EmbeddedResource>
+		<EmbeddedResource Include="Forms\HospitalForm.resx">
+			<DependentUpon>HospitalForm.cs</DependentUpon>
+		</EmbeddedResource>
+		<EmbeddedResource Include="Forms\PatientRequestForm.resx">
+			<DependentUpon>PatientRequestForm.cs</DependentUpon>
+		</EmbeddedResource>
+		<EmbeddedResource Include="Forms\BloodIssueForm.resx">
+			<DependentUpon>BloodIssueForm.cs</DependentUpon>
+		</EmbeddedResource>
+		<EmbeddedResource Include="Forms\ReportsForm.resx">
+			<DependentUpon>ReportsForm.cs</DependentUpon>
+		</EmbeddedResource>
+		<EmbeddedResource Include="Properties\Resources.resx">
+			<Generator>ResXFileCodeGenerator</Generator>
+			<LastGenOutput>Resources.Designer.cs</LastGenOutput>
+		</EmbeddedResource>
+	</ItemGroup>
+	<ItemGroup>
+		<None Include="Properties\Settings.settings">
+			<Generator>SettingsSingleFileGenerator</Generator>
+			<LastGenOutput>Settings.Designer.cs</LastGenOutput>
+		</None>
+		<None Include="App.config" />
+	</ItemGroup>
+	<Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

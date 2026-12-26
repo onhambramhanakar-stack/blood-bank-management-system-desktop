@@ -1,0 +1,23 @@
+BloodBankManagementSystem/
+├── Database/
+│   └── BloodBankDB.sql
+├── Models/
+│   ├── Donor.cs
+│   ├── BloodStock.cs
+│   ├── Hospital.cs
+│   ├── PatientRequest.cs
+│   └── BloodIssue.cs
+├── DataAccess/
+│   └── DatabaseHelper.cs
+├── Forms/
+│   ├── LoginForm.cs
+│   ├── DashboardForm.cs
+│   ├── DonorForm.cs
+│   ├── BloodStockForm.cs
+│   ├── HospitalForm.cs
+│   ├── PatientRequestForm.cs
+│   ├── BloodIssueForm.cs
+│   └── ReportsForm.cs
+├── Helpers/
+│   └── ValidationHelper.cs
+└── Program.cs
